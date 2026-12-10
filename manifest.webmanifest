@@ -3,7 +3,7 @@
   "name": "SU Needle Matcher",
   "short_name": "SU Needles",
   "description": "Match and compare SU carburettor needles - shape ranking and annular fuel insight.",
-  "start_url": "./SU_Needle_Matcher_v1.21c-protected.html",
+  "start_url": "./SU_Needle_Matcher_v1.23c-protected.html",
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
