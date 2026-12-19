@@ -1,11 +1,11 @@
 /* SU Needle Matcher service worker - lets the installed app open with no connection.
    Network first (so a newly uploaded file is picked up), cache as the offline fallback. */
-const CACHE = 'su-needles-v125c-2';
+const CACHE = 'su-needles-v126c';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './SU_Needle_Matcher_v1.25c-protected.html',
+  './SU_Needle_Matcher_v1.26c-protected.html',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png',
